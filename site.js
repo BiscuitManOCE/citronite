@@ -148,7 +148,7 @@ $$('.pal button').forEach((b) => b.addEventListener('click', async () => {
   setTimeout(() => { s.textContent = b.value; }, 1200);
 }));
 
-// Every page: a button back to the top, once you're a screen down. It steps aside for the game and for anything clickable it would cover.
+// Every page: a button back to the top, once you've scrolled a little. It steps aside for the game and for anything clickable it would cover.
 const up = document.createElement('button');
 up.className = 'up'; up.title = 'Back to top'; up.setAttribute('aria-label', 'Back to top');
 up.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
@@ -159,7 +159,7 @@ const showUp = () => {
     const r = e.getBoundingClientRect();
     return r.width && r.right > u.left - 8 && r.left < u.right + 8 && r.bottom > u.top - 8 && r.top < u.bottom + 8;
   };
-  up.classList.toggle('on', scrollY > innerHeight && !$('.playing') && ![...$$('.stepper,.cap,main :is(a,button,input),footer a')].some(covers));
+  up.classList.toggle('on', scrollY > 300 && !$('.playing') && ![...$$('.stepper,.cap,main :is(a,button,input),footer a')].some(covers));
 };
 for (const t of ['scroll', 'resize']) addEventListener(t, showUp, { passive: true });
 if (world) new MutationObserver(showUp).observe(world, { attributeFilter: ['class'] }); // the game starts and stops without a scroll
