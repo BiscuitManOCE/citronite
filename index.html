@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Storyboard: show your AI exactly what to build</title>
+<meta name="description" content="Plan any AI project on a board: an app, a website, a game, a book. Claude or ChatGPT writes the cards, you approve them, and it works from those. Free for Windows.">
+<meta name="theme-color" content="#d9d566">
+<link rel="icon" href="a/icon.png">
+<link rel="preload" href="f/Gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="f/HankenGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.className='js'+(matchMedia('(prefers-reduced-motion:reduce)').matches?'':' mo')</script>
+<script src="site.js" defer></script>
+<script src="game.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main">
+<a class="logo" href="index.html"><img src="a/icon.png" width="34" height="34" alt="">Storyboard</a>
+<a href="features.html">Features</a>
+<a href="about.html">About</a>
+<a class="btn s get" href="download.html?start">Download for Windows</a>
+<details><summary>Menu</summary><div><a href="features.html">Features</a><a href="about.html">About</a><a href="download.html">Download</a></div></details>
+</nav>
+<main id="main">
+<section class="hero">
+<div class="copy">
+<h1>Show your AI exactly what to build</h1>
+<p class="lead">Plan any AI project on a board first: an app, a website, a game, a book. <span class="wide">Claude or ChatGPT lays it out in cards, with words, pictures or both. </span>Approve what's right, and <span class="wide">it works</span><span class="slim">Claude or ChatGPT works</span> from those.</p>
+<a class="btn get" href="download.html?start">Download for Windows</a>
+<p class="small">Free. Version <span data-version>1.2.1</span>, <span data-size>118 MB</span>, Windows 10 or 11.</p>
+</div>
+<div class="board">
+<svg class="links" viewBox="0 0 900 880" aria-hidden="true"><path pathLength="1" d="M300 460H326Q350 460 350 436V262Q350 238 374 238H400"/><path pathLength="1" d="M300 490H400"/><path pathLength="1" d="M300 520H326Q350 520 350 544V716Q350 740 374 740H400"/></svg>
+<div class="card" data-d="1" style="left:0;top:290px;width:300px"><div class="st" style="height:300px"><img src="a/rook-front.webp" width="300" height="300" alt="Rook in pixel art: a small courier in a rust poncho and a big round helmet"></div><div class="t">Rook<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">The player. A salvage courier in a rust poncho and round bone helmet.</div></div>
+<div class="card" data-d=".55" style="left:400px;top:112px;width:224px"><div class="st"><div class="run"></div></div><div class="t">Rook, run<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">8 frames, loops.</div></div>
+<div class="card" data-d="1.5" style="left:400px;top:432px;width:224px"><div class="st"><div class="fire"></div></div><div class="t">Pulse carbine<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">24 rounds, 8 shots per second.</div></div>
+<div class="card" data-d=".8" style="left:400px;top:664px;width:400px"><div class="st" style="height:225px"><img src="a/harbour.webp" width="1280" height="720" alt="A harbour dock with containers, crates and lamps"></div></div>
+</div>
+</section>
+
+<section class="sec any">
+<div class="top"><h2 style="max-width:12em">It works for anything you make with AI</h2><p><span class="wide">An app, a website, a game, a book, or a plan with no pictures at all. </span>If you'd explain it to an AI, it fits on a board.</p></div>
+<div class="seg kindof" role="group" aria-label="Kind of project"><button value="app" aria-pressed="true">App</button><button value="website" aria-pressed="false">Website</button><button value="novel" aria-pressed="false">Novel</button><button value="letter" aria-pressed="false">Newsletter</button></div>
+<div class="plain" id="b-app"><p class="say">“Plan an app that reminds me to water my plants.”</p><div class="cols"><div><div class="wire-in"><div class="card idea"><div class="t">One reminder a day<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">Every plant that needs water, in one message at 9 am.</div></div></div></div><div><div class="wire-in"><div class="card "><div class="t">Version one<em>Draft</em></div><div class="n"><p><b>Today:</b> what needs water now.</p><p><b>All plants:</b> name, room, how often.</p><p><b>Add a plant:</b> three questions, then done.</p></div><ul class="n todo"><li>Does it need accounts?</li><li>Phone only, or a website too?</li></ul></div></div></div><div><div class="wire-in"><div class="card keep"><div class="t">Works with no signal<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">Everything is saved on the phone first.</div></div></div><div class="wire-in"><div class="card avoid"><div class="t">No streaks or badges<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">Missing a day should not feel like losing.</div></div></div></div></div></div>
+<div class="plain" id="b-website"><p class="say">“Plan a website for my bakery.”</p><div class="cols"><div><div class="wire-in"><div class="card "><div class="strip" style="grid-template-columns:repeat(4,1fr)"><span style="background:#B9773A"></span><span style="background:#F6EFE2"></span><span style="background:#8E2438"></span><span style="background:#2A2320"></span></div><div class="t">Bakery colours<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">Crust, flour, jam and ink.</div></div></div></div><div><div class="wire-in"><div class="card "><div class="t">Pages<em>Draft</em></div><div class="n"><p><b>Home:</b> today's bread and the opening hours.</p><p><b>Menu:</b> prices, and what sells out first.</p><p><b>Order a cake:</b> size, flavour, pick-up day.</p><p><b>Find us:</b> map, parking, bus stop.</p></div><ul class="n todo"><li>Can people pay online, or only reserve?</li></ul></div></div></div><div><div class="wire-in"><div class="card keep"><div class="t">Opening hours on every page<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">It's what most people came for.</div></div></div><div class="wire-in"><div class="card avoid"><div class="t">No stock photos<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">Only our own bread, even if the photo is worse.</div></div></div></div></div></div>
+<div class="plain" id="b-novel"><p class="say">“Help me plan a mystery novel.”</p><div class="cols"><div><div class="wire-in"><div class="card "><div class="t">Ines Varga<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">Retired locksmith, 61. Notices doors before faces.</div></div></div><div class="wire-in"><div class="card gone"><div class="t"><s>The neighbour did it</s><i class="mark no"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3 9 9M9 3 3 9"/></svg></i></div><div class="n">Too easy to guess by chapter four.</div></div></div></div><div><div class="wire-in"><div class="card "><div class="t">First three chapters<em>Draft</em></div><div class="n"><p><b>1.</b> Ines is asked to open a flat. The lock was changed from the inside.</p><p><b>2.</b> The owner turns up, alive, and says it isn't their flat.</p><p><b>3.</b> She finds her own mark on the old lock.</p></div><ul class="n todo"><li>Does she tell the police about the mark?</li></ul></div></div></div><div><div class="wire-in"><div class="card keep"><div class="t">First person, past tense<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">We only know what Ines knows.</div></div></div><div class="wire-in"><div class="card avoid"><div class="t">No clue the reader can't see<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">They have to be able to work it out.</div></div></div></div></div></div>
+<div class="plain" id="b-letter"><p class="say">“Set up my weekly newsletter.”</p><div class="cols"><div><div class="wire-in"><div class="card idea"><div class="t">Reader question<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">End on one question. Print the best answer next week.</div></div></div></div><div><div class="wire-in"><div class="card "><div class="t">Every issue<em>Draft</em></div><div class="n"><p><b>One story:</b> something that happened this week.</p><p><b>Three links:</b> one line each on why they're worth it.</p><p><b>One question.</b></p><p>Under 600 words. Out on Friday at 8 am.</p></div><ul class="n todo"><li>Do guests get a slot?</li></ul></div></div></div><div><div class="wire-in"><div class="card keep"><div class="t">Sounds like an email to a friend<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">Read it out loud before it goes.</div></div></div><div class="wire-in"><div class="card avoid"><div class="t">No “in today's fast-paced world”<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></div><div class="n">Start with the thing that happened.</div></div></div></div></div></div>
+<p class="small">Made-up examples. There isn't a picture in any of them, and your AI can still work from every card.</p>
+</section>
+
+<section class="story">
+<div class="intro"><h2>Watch one come together</h2><p class="lead">This is the example that comes with the app, made again from an empty board. We picked a game because it needs a bit of everything: pictures, movement, rules and a plan. Have a go as you scroll.</p></div>
+<div class="tour">
+<div class="view"><div class="bar"><b>Dry Harbour</b><span id="count"></span></div><div class="space">
+<svg class="wires" viewBox="0 0 2200 1500" aria-hidden="true"><path data-s="2" d="M400 300H520"/><path data-s="3" d="M820 290H860Q890 290 890 260V170Q890 140 920 140H960"/><path data-s="4" d="M820 330H860Q890 330 890 360V470Q890 500 920 500H960"/><path data-s="5" d="M1820 180H1850Q1880 180 1880 150V60Q1880 30 1910 30H1940"/><path data-s="5" d="M1820 270H1940"/><path data-s="5" d="M1820 350H1850Q1880 350 1880 380V480Q1880 510 1910 510H1940"/><path data-s="6" d="M1445 380V760"/><path data-s="6" d="M1550 830H1600"/><path data-s="6" d="M1445 850V1000"/><path data-s="6" d="M1810 1030V1070"/><path data-s="7" d="M670 540V660"/></svg>
+<span class="wire" data-s="3" style="left:890px;top:215px">run cycle</span><span class="wire" data-s="4" style="left:890px;top:415px">variation</span><span class="wire" data-s="5" style="left:1880px;top:100px">walls</span><span class="wire" data-s="5" style="left:1880px;top:270px">cover</span><span class="wire" data-s="5" style="left:1880px;top:430px">hazard</span><span class="wire" data-s="6" style="left:1445px;top:560px">event</span>
+<button class="card take" data-s="1" style="left:0px;top:60px;width:190px" aria-pressed="false"><span class="st"><img src="a/take-0.webp" width="480" height="480" alt=""></span><span class="t">Courier 1<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span></button>
+<button class="card take" data-s="1" style="left:210px;top:60px;width:190px" aria-pressed="false"><span class="st"><img src="a/take-1.webp" width="480" height="480" alt=""></span><span class="t">Courier 2<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span></button>
+<button class="card take" data-s="1" style="left:0px;top:330px;width:190px" aria-pressed="false"><span class="st"><img src="a/take-2.webp" width="480" height="480" alt=""></span><span class="t">Courier 3<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span></button>
+<button class="card take" data-s="1" style="left:210px;top:330px;width:190px" aria-pressed="false"><span class="st"><img src="a/take-3.webp" width="480" height="480" alt=""></span><span class="t">Courier 4<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span></button>
+<div class="card " data-s="2" style="left:520px;top:130px;width:300px"><div class="st turn"><i role="img" aria-label="Rook, drawn from 32 angles"></i></div><span class="t">Rook<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span><div class="n">The player. A salvage courier in a rust poncho and round bone helmet.</div></div>
+<div class="card " data-s="3" style="left:960px;top:-20px;width:240px"><div class="st anim"><div class="run" role="img" aria-label="Rook's run cycle, looping"></div></div><span class="t">Rook, run<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span><div class="slider"><label for="fps">Speed</label><input id="fps" type="range" min="2" max="24" value="12" autocomplete="off"><output for="fps">12 fps</output></div></div>
+<div class="card fig" data-s="4" style="left:960px;top:360px;width:240px"><div class="st"><img class="out" src="a/rook-heavy.webp" width="480" height="480" alt="A bulkier Rook in steel armour"></div><span class="t">Rook, heavy armour</span><div class="n">Too bulky. Lost the quick courier feel and hid the poncho.</div><div class="seg" role="group" aria-label="Status of Rook, heavy armour"><button class="d" aria-pressed="false">Draft</button><button class="r" aria-pressed="true">Rejected</button></div></div>
+<div class="card " data-s="5" style="left:1340px;top:60px;width:480px"><div class="dockpic"><img src="a/harbour.webp" width="1280" height="720" alt="The Dry Harbour dock"><svg viewBox="0 0 1280 720" aria-hidden="true"><g id="walls"><path d="M573 11 583 10 845 143 846 282 738 328 732 327 477 200 477 53Z"/><path d="M848 149 858 148 1120 281 1121 420 1013 466 1007 465 752 338 752 191Z"/></g><g id="cover"><path d="M459 384 515 356 515 285 404 231 348 259 348 328Z"/><path d="M751 530 807 502 807 431 696 377 640 405 640 474Z"/></g><rect id="hazard" x="608" y="272" width="70" height="127" rx="14"/></svg></div><span class="t">Dry Harbour<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span><div class="n">First level. Pale concrete dock over deep water. Bright, open ground so threats stand out.</div></div>
+<button class="card part" data-s="5" style="left:1940px;top:-60px;width:170px" data-h="walls" aria-pressed="false"><span class="st"><img src="a/container.webp" alt="" style="height:120px;width:auto"></span><span class="t">Container<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span></button>
+<button class="card part" data-s="5" style="left:1940px;top:180px;width:170px" data-h="cover" aria-pressed="false"><span class="st"><img src="a/crate.webp" alt="" style="height:130px;width:auto"></span><span class="t">Crate<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span></button>
+<button class="card part" data-s="5" style="left:1940px;top:420px;width:170px" data-h="hazard" aria-pressed="false"><span class="st"><img src="a/barrel-rust.webp" alt="" style="height:140px;width:auto"></span><span class="t">Barrel<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span></button>
+<div class="card idea" data-s="6" style="left:1340px;top:760px;width:210px"><span class="t">Rising tide</span><div class="n">Water covers the outer dock every two minutes and pushes the fight inward.</div></div>
+<div class="card " data-s="6" style="left:1600px;top:700px;width:420px"><div class="tide still"></div><span class="t">Tide, in and out</span><div class="slider"><label for="clock">Time</label><input id="clock" type="range" min="0" max="120" value="0" autocomplete="off"><output for="clock">0 s</output></div></div>
+<div class="card " data-s="6" style="left:1600px;top:1070px;width:420px"><span class="t">Rising tide, the plan</span><ol class="n times"><li><b>0 to 85 s:</b> the whole dock is dry.</li><li><b>85 to 95 s:</b> the siren sounds and foam shows where the water will reach.</li><li><b>95 to 120 s:</b> the outer 2 tiles are under water, then it drains.</li></ol></div>
+<div class="card avoid" data-s="6" style="left:1340px;top:1000px;width:210px"><span class="t">Never flood without a warning</span><div class="n">Ten seconds of siren and foam, every time. A tide you could not see coming feels like a cheat.</div></div>
+<div class="card " data-s="7" style="left:0px;top:640px;width:400px"><div class="strip"><span style="background:#A5472E"></span><span style="background:#EDE5CB"></span><span style="background:#27D1AD"></span><span style="background:#FCD516"></span><span style="background:#CBCDBA"></span><span style="background:#1F5A66"></span><span style="background:#8A969C"></span><span style="background:#060522"></span></div><span class="t">Harbour palette<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span></div>
+<div class="card avoid" data-s="7" style="left:0px;top:780px;width:190px"><span class="t">Yellow is never decoration<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span><div class="n">Players learn that yellow means pick this up.</div></div>
+<div class="card keep" data-s="7" style="left:210px;top:780px;width:190px"><span class="t">A dark outline on everything<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span><div class="n">One pixel, near-black navy.</div></div>
+<div class="card " data-s="7" style="left:520px;top:660px;width:300px"><div class="fire"></div><span class="t">Pulse carbine<i class="mark"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 5 9.2 10 3.2"/></svg></i></span><div class="n">24 rounds, 8 shots per second.</div></div>
+<div class="card " data-s="7" style="left:520px;top:960px;width:680px"><img src="a/hud.webp" width="1280" height="720" loading="lazy" alt="The game screen: health bottom left, ammo bottom right, goal at the top"><span class="t">In-game HUD</span></div>
+</div></div>
+<div class="tale" aria-live="polite">
+<article data-cam="-30 20 460 590" data-m="-20 40 440 540"><p class="say">“Draw me four versions of a salvage courier.”</p><h3>Pick the one you like</h3><p>An image tool drew these four from one prompt, and they land on the board as drafts. <span class="mouse">Click</span><span class="touch">Tap</span> one to approve it.</p><p class="reply"></p></article>
+<article data-cam="470 90 400 500" data-m="510 120 320 365"><p class="say">“Show me every side.”</p><h3>Check every angle</h3><p><span class="mouse">Move your cursor and Rook turns to face it.</span><span class="touch">Drag across Rook to turn it.</span> All 32 angles sit on one card, so your AI sees them too when it builds.</p></article>
+<article data-cam="560 -60 680 560" data-m="930 -30 300 360"><p class="say">“Now make Rook run.”</p><h3>Watch it move</h3><p>Animations play right on the board. Drag the speed until it feels right. The card keeps the number, and your AI builds to it.</p></article>
+<article data-cam="700 200 560 640" data-m="940 350 280 350"><p class="say">“Try heavier armour.”</p><h3>Say no, and say why</h3><p>Set the card to Rejected. It stays on the board with your reason, so your AI knows not to build it.</p></article>
+<article data-cam="1310 -90 830 760" data-m="1325 45 510 440"><p class="say">“Design the first level.”</p><h3>Link what belongs together</h3><p>The dock links to its walls, its cover and its hazards. <span class="mouse">Click</span><span class="touch">Tap</span> one of the three and find it on the dock.</p></article>
+<article data-cam="1310 670 740 700" data-m="1585 690 450 356"><p class="say">“Plan the rising tide.”</p><h3>Get a plan with numbers in it</h3><p>When the siren sounds, how far the water comes and when it drains. Drag the slider to run one tide.</p><p><a href="features.html">See the whole plan</a></p></article>
+<article data-cam="-40 -110 2240 1500" data-m="-40 -110 2240 1500"><h3>That's the board</h3><p>The characters, the level, the rules and the reasons, all in one place. Start a new chat tomorrow and your AI reads it first.</p></article>
+</div>
+</div>
+</section>
+
+<section class="sec brief">
+<div><h2>Your AI gets the board in words and pictures</h2><p>When you ask it to build something, it opens a brief like this one, then looks at the images on each card it needs. You can read the same brief in the board's folder.</p><p>Try asking: “Make a Storyboard project for my idea and help me plan it.”</p></div>
+<div class="doc"><h3>Avoid this</h3><p><b>No soft gradients or blurry edges.</b> Early tests looked muddy next to the hard pixels.</p><p><b>Yellow is never decoration.</b> Players learn that yellow means pick this up.</p><h3>Characters</h3><p><b>Rook, approved.</b> The player. A salvage courier in a rust poncho and round bone helmet. About 130 pixels tall, two and a half heads.</p><p>Links to “Rook, run” as its run cycle, and to “Pulse carbine”, which it carries.</p><h3>Rejected, do not build</h3><p><b>Rook, heavy armour.</b> Too bulky. Lost the quick courier feel and hid the poncho.</p></div>
+</section>
+
+<section class="world" id="play">
+<div class="pin">
+<div class="stage"><img class="water" src="a/w-water.webp" width="2560" height="1872" alt=""><div class="scene" role="group" aria-label="The Dry Harbour dock, a small game you can play">
+<img class="under" src="a/w-under.webp" width="2560" height="1440" loading="lazy" alt=""><img class="dock" src="a/w-dock.webp" width="2560" height="1440" alt="">
+<svg class="foam" viewBox="0 0 1280 720" aria-hidden="true"><path/></svg>
+<!--level-->
+<img class="drop walls" src="a/p-steel.webp" data-area="4.62 5.12 8.67 6.82" style="left:37.266%;top:1.528%;width:28.906%;z-index:1" alt="">
+<img class="drop walls" src="a/p-rust.webp" data-area="0.33 5.12 4.38 6.82" style="left:58.750%;top:20.694%;width:28.906%;z-index:1" alt="">
+<img class="drop post" src="a/p-siren.webp" data-area="8.29 4.44 8.61 4.76" style="left:33.438%;top:6.806%;width:4.609%;z-index:222" alt="">
+<img class="drop cover" src="a/p-crate.webp" data-area="6.78 2.10 7.64 2.96" style="left:27.266%;top:32.222%;width:8.594%;z-index:328" alt="">
+<img class="drop post" src="a/p-lamp.webp" data-area="8.29 0.39 8.61 0.71" style="left:14.297%;top:25.139%;width:2.422%;z-index:352" alt="">
+<img class="drop cover" src="a/p-crate.webp" data-area="5.92 2.10 6.78 2.96" style="left:31.641%;top:35.972%;width:8.594%;z-index:356" alt="">
+<img class="drop hazard" src="a/p-barrel-rust.webp" data-area="4.23 3.28 4.77 3.82" style="left:47.656%;top:38.056%;width:5.156%;z-index:382" alt="">
+<img class="drop hazard" src="a/p-barrel.webp" data-area="4.23 0.68 4.77 1.22" style="left:34.688%;top:49.722%;width:5.156%;z-index:466" alt="">
+<img class="drop cover" src="a/p-crate.webp" data-area="2.22 2.10 3.08 2.96" style="left:50.078%;top:52.500%;width:8.594%;z-index:474" alt="">
+<img class="drop post" src="a/p-lamp.webp" data-area="0.39 4.44 0.71 4.76" style="left:74.062%;top:42.222%;width:2.422%;z-index:475" alt="">
+<img class="drop cover" src="a/p-crate.webp" data-area="1.36 2.10 2.22 2.96" style="left:54.375%;top:56.250%;width:8.594%;z-index:502" alt="">
+<!--/level-->
+<div class="runner"><i></i></div>
+<span class="tag" id="t1" style="left:52%;top:17%">walls</span><span class="tag" id="t2" style="left:33.6%;top:34%">cover</span><span class="tag" id="t3" style="left:50.2%;top:38.5%">hazard</span>
+</div></div>
+<div class="hud" hidden><b id="cells">0</b><span id="best"></span><div class="clock"><i></i></div><span id="tide">12.0 s</span><button id="stop">Stop</button></div>
+<div class="cap"><div class="ready"><h2 id="over">Then your AI builds it</h2><p id="result"><span class="wide">The dock, walls, cover and hazards each come from a card. </span>Claude built this small game from the board you just saw. Every power cell buys you a second or two. Run out of time and the tide takes the dock.</p><button class="btn" id="start">Play as Rook</button><p class="small"><span class="mouse">Arrow keys, WASD, or hold the mouse where you want to go.</span><span class="touch">Hold your finger where you want to go.</span></p></div>
+<div class="live" hidden><p class="small">From the board</p><p id="from"></p></div></div>
+</div>
+</section>
+
+<section class="sec app">
+<div class="top"><h2 style="max-width:11em">Start by taking the example apart</h2><p>Storyboard comes with this board, a small pixel-art shooter with 21 cards. Move things, reject a gun, then start your own project, whatever it is.</p></div>
+<img class="win" src="a/board-light.webp" width="2880" height="1800" loading="lazy" alt="The Storyboard app showing the Dry Harbour example: Rook linked to its animations and guns, and the harbour linked to its crates, barrels and containers">
+</section>
+
+<section class="sec with">
+<div><h2 style="margin-bottom:40px">One click connects the AI you already use</h2><ul class="rows"><li><b>Claude</b><span>desktop app</span></li><li><b>Claude Code</b><span>terminal or editor</span></li><li><b>ChatGPT and Codex</b><span>desktop app, terminal, editor</span></li><li><b>Anything else that takes MCP</b><span>copy and paste the setup</span></li></ul><p class="small" style="margin-top:18px">The claude.ai and chatgpt.com websites can't reach apps on your PC, so they won't work.</p></div>
+<div><h3 style="margin-top:12px">Your boards stay on your PC</h3><p style="margin-top:14px">Each board is a normal folder with your images in it. Storyboard uploads nothing. An AI you connect reads the cards it opens, under that company's own terms.</p><h3 style="margin-top:44px">It doesn't draw for you</h3><p style="margin-top:14px">Storyboard holds the pictures and the decisions. Make the art yourself, or have your AI make it with whatever image tool it has.</p></div>
+</section>
+
+<section class="end track"><h2>Put your first idea on a board</h2><p class="lead">There's an example board inside, so you've got something to poke at straight away.</p><a class="btn get" href="download.html?start">Download for Windows</a><div class="floor"></div><div class="r"><div class="run right"></div></div></section>
+</main>
+<footer><span>Storyboard</span><a href="features.html">Features</a><a href="download.html">Download</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="https://github.com/BiscuitManOCE/citronite">GitHub</a></footer>
+</body>
+</html>
