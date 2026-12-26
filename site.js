@@ -2,7 +2,7 @@ const $ = (s) => document.querySelector(s), $$ = (s) => document.querySelectorAl
 const clamp = (v) => Math.min(1, Math.max(0, v)), out = (t) => 1 - (1 - t) ** 3;
 const root = document.documentElement, motion = root.classList.contains('mo');
 const small = matchMedia('(max-width:700px),(max-width:900px) and (orientation:portrait),(max-height:520px)'); // phones and upright tablets, same as in site.css
-const INSTALLER = 'https://github.com/BiscuitManOCE/citronite/releases/latest/download/Storyboard-Setup.exe';
+const INSTALLER = 'https://github.com/BiscuitManOCE/citronite/releases/latest/download/Citronite-Setup.exe';
 
 /** On small screens a story takes one screen: Back, Next or a swipe instead of scrolling. set(n) shows step n. */
 function stepper(host, count, set, last) {
@@ -148,13 +148,30 @@ $$('.pal button').forEach((b) => b.addEventListener('click', async () => {
   setTimeout(() => { s.textContent = b.value; }, 1200);
 }));
 
+// Every page: a button back to the top, once you're a screen down. It steps aside for the game and for anything clickable it would cover.
+const up = document.createElement('button');
+up.className = 'up'; up.title = 'Back to top'; up.setAttribute('aria-label', 'Back to top');
+up.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+up.addEventListener('click', () => { $('.logo').focus({ preventScroll: true }); scrollTo({ top: 0, behavior: motion ? 'smooth' : 'auto' }); });
+document.body.append(up);
+const showUp = () => {
+  const u = up.getBoundingClientRect(), covers = (e) => {
+    const r = e.getBoundingClientRect();
+    return r.width && r.right > u.left - 8 && r.left < u.right + 8 && r.bottom > u.top - 8 && r.top < u.bottom + 8;
+  };
+  up.classList.toggle('on', scrollY > innerHeight && !$('.playing') && ![...$$('.stepper,.cap,main :is(a,button,input),footer a')].some(covers));
+};
+for (const t of ['scroll', 'resize']) addEventListener(t, showUp, { passive: true });
+if (world) new MutationObserver(showUp).observe(world, { attributeFilter: ['class'] }); // the game starts and stops without a scroll
+showUp();
+
 // Download. A phone can't run the installer, so there the button shares the page instead.
 const phone = matchMedia('(pointer:coarse)').matches && !/Windows/.test(navigator.userAgent), page = new URL('download.html', location.href).href;
 if (phone) {
   $$('.get').forEach((b) => {
     b.textContent = 'Send the link to your PC';
-    b.href = `mailto:?subject=Storyboard&body=${encodeURIComponent(page)}`; // used if this browser has no share sheet
-    if (navigator.share) b.addEventListener('click', (e) => { e.preventDefault(); navigator.share({ title: 'Storyboard for Windows', url: page }).catch(() => {}); });
+    b.href = `mailto:?subject=Citronite&body=${encodeURIComponent(page)}`; // used if this browser has no share sheet
+    if (navigator.share) b.addEventListener('click', (e) => { e.preventDefault(); navigator.share({ title: 'Citronite for Windows', url: page }).catch(() => {}); });
   });
 } else if ($('.dl')) {
   const started = () => {
